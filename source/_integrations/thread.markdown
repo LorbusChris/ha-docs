@@ -262,6 +262,22 @@ Before you merge, keep the following in mind:
 
 The **Merge with preferred network** button is only shown when you have a preferred network and Home Assistant manages a border router on the other network. After the merge, the old network can stay listed with its credentials. If you no longer need them, you can remove them.
 
+### Rotating the network key
+
+If Home Assistant manages a border router on a Thread network, you can give that network a new network key. Home Assistant generates the key, so you don't need to enter anything.
+
+1. Go to {% my config_thread title="**Settings** > **Connectivity** > **Thread**" %}.
+2. On the card of the network, select **Rotate network key**.
+3. Read the confirmation, then select **Rotate key**.
+
+About 5 minutes later, every device on the network switches to the new key at the same time. Thread stays up, and you don't need to commission any device again.
+
+Before you rotate the key, keep the following in mind:
+
+- A device that is off or asleep through the whole delay keeps the old key and has to be added again.
+- Border routers from other vendors switch too, but their apps may keep the old key.
+- The old key can't be restored. Only another rotation replaces the key again.
+
 ## Troubleshooting
 
 This section helps you resolve common issues with Thread networks and device commissioning.
